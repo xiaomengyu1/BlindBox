@@ -1,0 +1,44 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 0 6px;
+}
+
+.header-left {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.logo-mark {
+  width: 42px;
+  height: 42px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #22d3ee, #7c3aed);
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  color: #0b1021;
+}
+
+.header-eyebrow {
+  margin: 0;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #8fb5ff;
+}
+
+.header-title {
+  margin: 2px 0;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.header-tagline {
+  margin: 0;
+  color: #b5bed1;
+  font-size: 14px;
+}
